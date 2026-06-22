@@ -1,0 +1,11 @@
+package com.neobank.beneficiary.repository;
+
+import com.neobank.beneficiary.entity.Beneficiary;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.List;
+
+public interface BeneficiaryRepository extends JpaRepository<Beneficiary, Long> {
+
+    List<Beneficiary> findByUserEmail(String userEmail);
+}
